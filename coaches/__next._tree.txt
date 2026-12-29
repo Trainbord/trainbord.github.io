@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/0i92ki650pp03.css","style"]
+:HL["/_next/static/chunks/36cekx-ir2ro8.css","style"]
 :HL["/_next/static/media/geist_latin_wght_normal-s.p.20f3xrkj613ah.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/newsreader_latin_opsz_normal-s.p.0dc79pquxokce.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"coaches","h":96,"c":"$Q2"}]]
-0:{"b":"yOGr05hQNfB7fd4xghn1o","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"D6hajGQEvTDn2dfrd1hE_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
