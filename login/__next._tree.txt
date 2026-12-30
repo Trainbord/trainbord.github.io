@@ -3,4 +3,4 @@
 :HL["/_next/static/media/newsreader_latin_opsz_normal-s.p.0dc79pquxokce.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"login","h":96,"c":"$Q2"}]]
-0:{"b":"vjg19weSW0WjUWBkTDw00","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"U_BiyetQD4hT0dvTwUmTb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
