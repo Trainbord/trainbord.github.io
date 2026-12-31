@@ -1,12 +1,12 @@
 1:"$Sreact.fragment"
 2:"/_next/static/chunks/0j53okz9znire.js"
-3:"/_next/static/chunks/0_xazjqe_unxf.js"
+3:"/_next/static/chunks/0b9u938123tjg.js"
 4:I[41154,["$2","$3"],"default"]
 5:I[77648,["$2","$3"],"default"]
 6:"/_next/static/chunks/0fusf542vd7nn.js"
 7:I[8946,["$2","$3","$6"],""]
 8:I[91766,["$2","$3"],"UxHelpers"]
-f:"/_next/static/chunks/2orl9-geb-uqr.js"
+f:"/_next/static/chunks/0sjvhx3quxl6x.js"
 10:"/_next/static/chunks/07q3zskj0ln88.js"
 11:I[56734,["$2","$3","$f","$10"],"Coaches"]
 12:I[29674,["$2","$3"],"OutletBoundary"]
@@ -15,42 +15,43 @@ f:"/_next/static/chunks/2orl9-geb-uqr.js"
 17:I[29674,["$2","$3"],"$16"]
 18:"MetadataBoundary"
 19:I[29674,["$2","$3"],"$18"]
-:HL["/_next/static/chunks/3yt690wzw8q2_.css","style"]
+:HL["/_next/static/chunks/3h9omzj-6ygxg.css","style"]
 a:X
 d:X
 d:C
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/2orl9-geb-uqr.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/07q3zskj0ln88.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$a"}}]]
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/0sjvhx3quxl6x.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/07q3zskj0ln88.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$a"}}]]
 b:[["children",{"s":"coaches","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3yt690wzw8q2_.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0j53okz9znire.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0_xazjqe_unxf.js","async":true}]],["$","html",null,{"lang":"en","className":"yP1t3W_variable _YtkmG_variable h-full","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":":root{--ground:#FAF9F6;--surface:#FFFFFF;--raised:#F3F1EC;--line:#E6E3DD;--ink:#111111;--muted:#6E6C67;--ember:#111111;--ember-ink:#2E2E2C;--ember-soft:#EFECE6;--lane:#A98B60;--lane-soft:#F3ECE1;--turf:#5F6152;--turf-soft:#ECEDE5;--volt:#EFE8DA;--volt-ink:#111111;--gold:#C5A267;--gold-ink:#8C6E3F;--gold-soft:#F3ECDD;--danger:#9E3B32}[data-theme=dark]{--ground:#0B0B0B;--surface:#111111;--raised:#1C1C1B;--line:#2A2A28;--ink:#F5F4F0;--muted:#A19F99;--ember:#F5F4F0;--ember-ink:#FFFFFF;--ember-soft:#2A2A28;--lane:#C9AE85;--lane-soft:#2B251C;--turf:#A7A996;--turf-soft:#22231E;--volt:#EFE8DA;--volt-ink:#111111;--gold:#C5A267;--gold-ink:#D6BB8A;--gold-soft:#2B251C;--danger:#E0857B}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){if(self===top)return;try{if(top.location.origin===location.origin)return}catch(e){}document.documentElement.style.display='none'})();(function(){try{var c=localStorage.getItem('trainbord.theme')||'light';var d=c==='dark'||(c==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);var t=d?'dark':'light';document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name=\"theme-color\"]');if(m)m.setAttribute('content',t==='dark'?'#0B0B0B':'#FAF9F6')}catch(e){}})();"}}],["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}]]}],["$","body",null,{"className":"min-h-full font-sans text-base","children":[["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"className":"mx-auto flex min-h-dvh w-full max-w-[640px] flex-col px-6 py-8 sm:px-8","children":[["$","$L7",null,{"href":"/","aria-label":"Trainbord home","children":["$","span",null,{"className":"inline-flex items-center gap-2.5","children":[["$","span",null,{"className":"grid place-items-center rounded-[28%] border border-gold/60","style":{"width":30,"height":30},"aria-hidden":"true","children":["$","svg",null,{"viewBox":"0 0 24 24","width":17.4,"height":17.4,"fill":"none","stroke":"var(--gold)","strokeWidth":"1.5","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 7h12M6 4.5v5M18 4.5v5M3.5 5.75v2.5M20.5 5.75v2.5M12 7v13"}]}]}],["$","span",null,{"className":"font-display text-[22px] font-normal tracking-[-0.01em]","children":"Trainbord"}]]}]}],["$","div",null,{"className":"my-auto py-12","children":[["$","h1",null,{"className":"text-[clamp(36px,5vw,52px)]","children":"This page does not exist"}],["$","p",null,{"className":"mt-3 text-muted","children":"The link may be old or mistyped."}],["$","div",null,{"className":"mt-6 flex flex-wrap gap-2","children":[["$","$L7",null,{"href":"/app","className":"btn btn-primary","children":"Open the app"}],["$","$L7",null,{"href":"/","className":"btn btn-quiet","children":"Trainbord home"}]]}]]}]]}],[]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#FAF9F6"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Voor coaches: al je klanten in één app · Trainbord"}],["$","meta","1",{"name":"description","content":"Plan trainingen, zie wie je nodig heeft en hou contact met je klanten. Met je eigen logo en kleur. Nu gratis te gebruiken."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],"$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],"$L2f"]}],"p":"$@30","v":null,"s":"$a"}},"a":"$@31","u":"$@32","b":"VRv77B2s7EwhDo4EUoOBm"}
-33:I[77189,["$2","$3"],"IconMark"]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3h9omzj-6ygxg.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0j53okz9znire.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0b9u938123tjg.js","async":true}]],["$","html",null,{"lang":"en","className":"yP1t3W_variable _YtkmG_variable h-full","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":":root{--ground:#FAF9F6;--surface:#FFFFFF;--raised:#F3F1EC;--line:#E6E3DD;--ink:#111111;--muted:#6E6C67;--ember:#111111;--ember-ink:#2E2E2C;--ember-soft:#EFECE6;--lane:#A98B60;--lane-soft:#F3ECE1;--turf:#5F6152;--turf-soft:#ECEDE5;--volt:#EFE8DA;--volt-ink:#111111;--gold:#C5A267;--gold-ink:#8C6E3F;--gold-soft:#F3ECDD;--danger:#9E3B32}[data-theme=dark]{--ground:#0B0B0B;--surface:#111111;--raised:#1C1C1B;--line:#2A2A28;--ink:#F5F4F0;--muted:#A19F99;--ember:#F5F4F0;--ember-ink:#FFFFFF;--ember-soft:#2A2A28;--lane:#C9AE85;--lane-soft:#2B251C;--turf:#A7A996;--turf-soft:#22231E;--volt:#EFE8DA;--volt-ink:#111111;--gold:#C5A267;--gold-ink:#D6BB8A;--gold-soft:#2B251C;--danger:#E0857B}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){if(self===top)return;try{if(top.location.origin===location.origin)return}catch(e){}document.documentElement.style.display='none'})();(function(){try{var c=localStorage.getItem('trainbord.theme')||'light';var d=c==='dark'||(c==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);var t=d?'dark':'light';document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name=\"theme-color\"]');if(m)m.setAttribute('content',t==='dark'?'#0B0B0B':'#FAF9F6')}catch(e){}})();"}}],["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}]]}],["$","body",null,{"className":"min-h-full font-sans text-base","children":[["$","div",null,{"aria-hidden":true,"className":"pointer-events-none fixed inset-x-0 top-0 z-50 h-[env(safe-area-inset-top)] bg-[#111111] print:hidden"}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"className":"mx-auto flex min-h-dvh w-full max-w-[640px] flex-col px-6 pb-8 pt-[calc(env(safe-area-inset-top)+2rem)] sm:px-8","children":[["$","$L7",null,{"href":"/","aria-label":"Trainbord home","children":["$","span",null,{"className":"inline-flex items-center gap-2.5","children":[["$","span",null,{"className":"grid place-items-center rounded-[28%] border border-gold/60","style":{"width":30,"height":30},"aria-hidden":"true","children":["$","svg",null,{"viewBox":"0 0 24 24","width":17.4,"height":17.4,"fill":"none","stroke":"var(--gold)","strokeWidth":"1.5","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 7h12M6 4.5v5M18 4.5v5M3.5 5.75v2.5M20.5 5.75v2.5M12 7v13"}]}]}],["$","span",null,{"className":"font-display text-[22px] font-normal tracking-[-0.01em]","children":"Trainbord"}]]}]}],["$","div",null,{"className":"my-auto py-12","children":[["$","h1",null,{"className":"text-[clamp(36px,5vw,52px)]","children":"This page does not exist"}],["$","p",null,{"className":"mt-3 text-muted","children":"The link may be old or mistyped."}],["$","div",null,{"className":"mt-6 flex flex-wrap gap-2","children":[["$","$L7",null,{"href":"/app","className":"btn btn-primary","children":"Open the app"}],["$","$L7",null,{"href":"/","className":"btn btn-quiet","children":"Trainbord home"}]]}]]}]]}],[]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#FAF9F6"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Voor coaches: al je klanten in één app · Trainbord"}],["$","meta","1",{"name":"description","content":"Plan trainingen, zie wie je nodig heeft en hou contact met je klanten. Met je eigen logo en kleur. Nu gratis te gebruiken."}],"$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],"$L30"]}],"p":"$@31","v":null,"s":"$a"}},"a":"$@32","u":"$@33","b":"Tvfvp4dEQHUqN3sdza4pq"}
+34:I[77189,["$2","$3"],"IconMark"]
 14:null
-1a:["$","link","3",{"rel":"canonical","href":"https://trainbord.github.io/coaches/"}]
-1b:["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}]
-1c:["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Trainbord"}]
-1d:["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]
-1e:["$","meta","7",{"property":"og:title","content":"Voor coaches: al je klanten in één app"}]
-1f:["$","meta","8",{"property":"og:description","content":"Plan trainingen, zie wie je nodig heeft en hou contact met je klanten. Met je eigen logo en kleur. Nu gratis te gebruiken."}]
-20:["$","meta","9",{"property":"og:url","content":"https://trainbord.github.io/coaches/"}]
-21:["$","meta","10",{"property":"og:site_name","content":"Trainbord"}]
-22:["$","meta","11",{"property":"og:locale","content":"en_GB"}]
-23:["$","meta","12",{"property":"og:image","content":"https://trainbord.github.io/og.png"}]
-24:["$","meta","13",{"property":"og:image:width","content":"1200"}]
-25:["$","meta","14",{"property":"og:image:height","content":"630"}]
-26:["$","meta","15",{"property":"og:image:alt","content":"Trainbord: coaching software for personal trainers and the athletes they train"}]
-27:["$","meta","16",{"property":"og:type","content":"website"}]
-28:["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}]
-29:["$","meta","18",{"name":"twitter:title","content":"Voor coaches: al je klanten in één app"}]
-2a:["$","meta","19",{"name":"twitter:description","content":"Plan trainingen, zie wie je nodig heeft en hou contact met je klanten. Met je eigen logo en kleur. Nu gratis te gebruiken."}]
-2b:["$","meta","20",{"name":"twitter:image","content":"https://trainbord.github.io/og.png"}]
-2c:["$","link","21",{"rel":"icon","href":"/tab-gold.png","type":"image/png","sizes":"96x96"}]
-2d:["$","link","22",{"rel":"apple-touch-icon","href":"/touch-gold.png"}]
-2e:["$","$L33","23",{}]
-2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1a:["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}]
+1b:["$","link","3",{"rel":"canonical","href":"https://trainbord.github.io/coaches/"}]
+1c:["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}]
+1d:["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Trainbord"}]
+1e:["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]
+1f:["$","meta","7",{"property":"og:title","content":"Voor coaches: al je klanten in één app"}]
+20:["$","meta","8",{"property":"og:description","content":"Plan trainingen, zie wie je nodig heeft en hou contact met je klanten. Met je eigen logo en kleur. Nu gratis te gebruiken."}]
+21:["$","meta","9",{"property":"og:url","content":"https://trainbord.github.io/coaches/"}]
+22:["$","meta","10",{"property":"og:site_name","content":"Trainbord"}]
+23:["$","meta","11",{"property":"og:locale","content":"en_GB"}]
+24:["$","meta","12",{"property":"og:image","content":"https://trainbord.github.io/og.png"}]
+25:["$","meta","13",{"property":"og:image:width","content":"1200"}]
+26:["$","meta","14",{"property":"og:image:height","content":"630"}]
+27:["$","meta","15",{"property":"og:image:alt","content":"Trainbord: coaching software for personal trainers and the athletes they train"}]
+28:["$","meta","16",{"property":"og:type","content":"website"}]
+29:["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","18",{"name":"twitter:title","content":"Voor coaches: al je klanten in één app"}]
+2b:["$","meta","19",{"name":"twitter:description","content":"Plan trainingen, zie wie je nodig heeft en hou contact met je klanten. Met je eigen logo en kleur. Nu gratis te gebruiken."}]
+2c:["$","meta","20",{"name":"twitter:image","content":"https://trainbord.github.io/og.png"}]
+2d:["$","link","21",{"rel":"icon","href":"/tab-gold.png","type":"image/png","sizes":"96x96"}]
+2e:["$","link","22",{"rel":"apple-touch-icon","href":"/touch-gold.png"}]
+2f:["$","$L34","23",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
 a:300
-32:true
+33:true
 a:C
-31:0
+32:0
 c:"$undefined"
 9:"$undefined"
-30:"$undefined"
+31:"$undefined"
 15:"$undefined"
